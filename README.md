@@ -4,7 +4,7 @@ Frame-time analysis for PC gamers and hardware reviewers. Drop in a capture, see
 
 [![npm](https://img.shields.io/npm/v/@anthonymercer/stutterscope)](https://www.npmjs.com/package/@anthonymercer/stutterscope)
 [![License: MIT](https://img.shields.io/badge/license-MIT-7cffb2.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-antonsoo.github.io%2Fstutterscope-7cffb2)](https://antonsoo.github.io/stutterscope/)
+[![Live demo](https://img.shields.io/badge/demo-anthonymerx.github.io%2Fstutterscope-7cffb2)](https://anthonymerx.github.io/stutterscope/)
 
 ![Stutterscope compares selected intervals from two recorded browser captures, retaining original frame numbers and measured slow-frame counts](docs/assets/interval-comparison.png)
 
@@ -33,14 +33,14 @@ charts render locally in your browser.
 ## Quickstart
 
 ```bash
-git clone https://github.com/antonsoo/stutterscope.git
+git clone https://github.com/anthonymerx/stutterscope.git
 cd stutterscope
 npm install && npm run dev
 ```
 
 Open the printed local URL, click one of the "load a synthetic sample"
 links, and you're looking at a real (synthetic, clearly labelled) capture.
-The [live demo](https://antonsoo.github.io/stutterscope/) provides browser
+The [live demo](https://anthonymerx.github.io/stutterscope/) provides browser
 interval analysis. Both process
 captures locally; no capture is uploaded.
 
@@ -60,7 +60,7 @@ npx @anthonymercer/stutterscope summary your-capture.csv
   confusing present intervals with CPU-start intervals. An official executable
   replay and an independent record-order oracle check 16 inputs.
   [Before/after evidence and format boundaries](studies/presentmon-default/README.md).
-  [Open the native 2.6 replay](https://antonsoo.github.io/stutterscope/?example=presentmon-default)
+  [Open the native 2.6 replay](https://anthonymerx.github.io/stutterscope/?example=presentmon-default)
   from a direct link or the landing page. The original 175-frame gold example
   remains separate from this 174-frame executable replay. [Publication checks](studies/presentmon-default/publication.md)
   are retained.
@@ -156,7 +156,7 @@ Six unmodified upstream capture files also stop reporting an invented zero.
 - **Native clock continuity:** filtered presents can leave valid CSV
   rows that are no longer adjacent observations. Compare their native clocks,
   split pacing/rolling context and keep unknown durations unknown. The built-in
-  **[Inspect filtered presents](https://antonsoo.github.io/stutterscope/?example=filtered-presents)** example uses attributed Intel test data; a separate
+  **[Inspect filtered presents](https://anthonymerx.github.io/stutterscope/?example=filtered-presents)** example uses attributed Intel test data; a separate
   untouched public FrameView capture exposes the same issue.
   [Concrete counterexamples and limits](studies/present-clock/README.md).
 - **PresentMon 2.x CPU-start continuity:** use millisecond
@@ -446,4 +446,4 @@ run `npm run lint && npm run typecheck && npm test` before opening a PR.
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>

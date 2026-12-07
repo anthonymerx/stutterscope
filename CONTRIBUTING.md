@@ -3,7 +3,7 @@
 Issues and PRs are welcome.
 
 ```bash
-git clone https://github.com/antonsoo/stutterscope.git
+git clone https://github.com/anthonymerx/stutterscope.git
 cd stutterscope
 npm install
 npm run dev       # local dev server

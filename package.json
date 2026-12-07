@@ -5,10 +5,10 @@
   "author": "Anthony Mercer",
   "license": "MIT",
   "type": "module",
-  "homepage": "https://antonsoo.github.io/stutterscope/",
+  "homepage": "https://anthonymerx.github.io/stutterscope/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/antonsoo/stutterscope.git"
+    "url": "git+https://github.com/anthonymerx/stutterscope.git"
   },
   "keywords": [
     "frame-time",

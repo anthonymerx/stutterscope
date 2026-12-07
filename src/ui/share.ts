@@ -197,7 +197,7 @@ export function renderReportCardCanvas(series: FrameSeries, summary: MetricsSumm
   ctx.fillStyle = "#7fa393";
   ctx.font = "400 12px 'JetBrains Mono', monospace";
   ctx.fillText(
-    `Generated locally with stutterscope — antonsoo.github.io/stutterscope — ${new Date().toISOString().slice(0, 10)}`,
+    `Generated locally with stutterscope — anthonymerx.github.io/stutterscope — ${new Date().toISOString().slice(0, 10)}`,
     60,
     CARD_H - 36,
   );

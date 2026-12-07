@@ -49,7 +49,7 @@ app.innerHTML = `
   <header class="top-bar">
     <div class="wordmark"><span class="blip" aria-hidden="true"></span>stutterscope<span class="tagline">frame-time analysis, entirely in your browser</span></div>
     <nav>
-      <a class="gh-link" href="https://github.com/antonsoo/stutterscope" target="_blank" rel="noopener">source</a>
+      <a class="gh-link" href="https://github.com/anthonymerx/stutterscope" target="_blank" rel="noopener">source</a>
     </nav>
   </header>
   <main>
@@ -58,7 +58,7 @@ app.innerHTML = `
   </main>
   <footer>
     Nothing you drop here is uploaded — parsing and every chart run locally in your browser.
-    &middot; <a href="https://github.com/antonsoo/stutterscope">stutterscope</a> is MIT-licensed.
+    &middot; <a href="https://github.com/anthonymerx/stutterscope">stutterscope</a> is MIT-licensed.
   </footer>
   <dialog id="mapping-dialog" aria-labelledby="mapping-dialog-title">
     <h2 id="mapping-dialog-title">Map columns</h2>
@@ -107,12 +107,12 @@ function renderDropzone(): void {
       <div class="captured-example"><strong>Filtered native presents</strong>
         <p>Intel PresentMon gold data with dropped presents removed. Inspect the clock gaps between 175 retained frames, even though every CSV row is valid.</p>
         <button class="btn small" id="native-example-btn" type="button">Inspect filtered presents</button>
-        <span>Test capture, not a game benchmark. <a href="https://github.com/antonsoo/stutterscope/tree/main/studies/present-clock">Source and transformation</a>.</span>
+        <span>Test capture, not a game benchmark. <a href="https://github.com/anthonymerx/stutterscope/tree/main/studies/present-clock">Source and transformation</a>.</span>
       </div>
       <div class="captured-example"><strong>Native PresentMon 2.6 telemetry</strong>
         <p>The official producer replayed an Intel ETL with filtered presents. Inspect CPU/GPU busy time, display latency and 83 clock gaps across 174 retained frames.</p>
         <button class="btn small" id="native-default-example-btn" type="button">Open native PresentMon 2.6</button>
-        <span>Offline ETL replay, not a game or hardware benchmark. <a href="https://github.com/antonsoo/stutterscope/tree/main/studies/presentmon-default">Producer, input hashes and limits</a>.</span>
+        <span>Offline ETL replay, not a game or hardware benchmark. <a href="https://github.com/anthonymerx/stutterscope/tree/main/studies/presentmon-default">Producer, input hashes and limits</a>.</span>
       </div>
     </div>
     <div id="status-area"></div>
