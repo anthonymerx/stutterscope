@@ -11,7 +11,7 @@ missing frame counts, restore dropped-frame totals, or invent durations.
 
 Source, hashes, transformation, independent ordinal oracle and the separate
 untouched FrameView counterexample are in
-[`studies/present-clock`](https://github.com/antonsoo/stutterscope/tree/main/studies/present-clock).
+[`studies/present-clock`](https://github.com/anthonymerx/stutterscope/tree/main/studies/present-clock).
 Regenerate with `python3 studies/present-clock/generate.py` from a source
 checkout with the pinned capture cache, or add `--fetch` to download it.
 The [Intel MIT license](LICENSE.txt) applies to this capture data.
