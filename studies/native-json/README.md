@@ -165,7 +165,7 @@ whether its original capture measured those values.
 
 Source and evidence were pushed at `28011a458cb735231a06cbc678accfd3d6a6be34`;
 the runtime is the clean-archive implementation `0fe8a4349fc1441ff0ec649fcabd8144f294b235`.
-The [live demo](https://antonsoo.github.io/stutterscope/) now serves deployment
+The [live demo](https://anthonymerx.github.io/stutterscope/) now serves deployment
 `b85a00737f8af143f12db236cc783309f7fb8132`. All **33 canonical files**, including
 the index and worker-containing app bundle, match the tested archive byte for
 byte. [Canonical served-file receipt](results/hosted-bytes.json).

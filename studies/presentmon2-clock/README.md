@@ -134,7 +134,7 @@ The [source revision `38f8d6f`](https://github.com/antonsoo/stutterscope/commit/
 was built from a fresh archive on Node 24.21.0 and deployed as
 [`7382642`](https://github.com/antonsoo/stutterscope/commit/7382642). The
 [canonical HTTP receipt](results/hosted-bytes.json) matched all 33 build files
-on [the public demo](https://antonsoo.github.io/stutterscope/), including the
+on [the public demo](https://anthonymerx.github.io/stutterscope/), including the
 root document before and after fetching the assets.
 
 The same four import, offline recomputation, stream-selection and JSON/Markdown

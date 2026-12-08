@@ -2,11 +2,11 @@
 
 The parser correction's native CSV can now be inspected without downloading a
 study file and finding the upload control. Open
-[the native PresentMon 2.6 example](https://antonsoo.github.io/stutterscope/?example=presentmon-default)
+[the native PresentMon 2.6 example](https://anthonymerx.github.io/stutterscope/?example=presentmon-default)
 or choose **Open native PresentMon 2.6** on the landing page.
 
 This is the unchanged `trace5-filtered.csv` produced by the official Windows
-executable from Intel's ETL. The [served provenance](https://antonsoo.github.io/stutterscope/native-presentmon-default/provenance.json)
+executable from Intel's ETL. The [served provenance](https://anthonymerx.github.io/stutterscope/native-presentmon-default/provenance.json)
 retains the executable, trace and CSV hashes, original flags and licence. It
 is an offline producer replay, not a new game or hardware benchmark.
 
