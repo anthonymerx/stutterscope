@@ -54,12 +54,15 @@ for (const width of [1440, 375]) test(`native PresentMon 2.x clocks and CPU-only
   expect(cpuOnly.metrics.telemetryCoverage.dropped).toBe(null);
   const compositor = cpuOnly.source.streams.find(s => s.application === "dwm.exe");
   await page.locator("#stream-select-a").selectOption(compositor.id);
-  await expect.poll(async () => (await download(page, "#export-json-btn", true)).source.stream).toBe(compositor.id);
+  await expect(page.locator(".run-meta")).toContainText(`${compositor.frameCount} frames`);
   const other = await download(page, "#export-json-btn", true);
+  expect(other.source.stream).toBe(compositor.id);
   expect(other.metrics.frameCount).toBe(compositor.frameCount);
   await page.locator("#stream-select-a").selectOption(cpuOnly.source.stream);
-  await expect.poll(async () => (await download(page, "#export-json-btn", true)).source.stream).toBe(cpuOnly.source.stream);
-  expect((await download(page, "#export-json-btn", true)).metrics).toEqual(cpuOnly.metrics);
+  await expect(page.locator(".run-meta")).toContainText(`${cpuOnly.metrics.frameCount} frames`);
+  const restored = await download(page, "#export-json-btn", true);
+  expect(restored.source.stream).toBe(cpuOnly.source.stream);
+  expect(restored.metrics).toEqual(cpuOnly.metrics);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   expect(errors).toEqual([]);
 });
