@@ -8,7 +8,7 @@ export default defineConfig({
   workers: 2,
   reporter: "list",
   outputDir: "../../test-results/hosted",
-  use: { baseURL: "https://antonsoo.github.io/stutterscope/", trace: "retain-on-failure" },
+  use: { baseURL: "https://anthonymerx.github.io/stutterscope/", trace: "retain-on-failure" },
   projects: [
     { name: "chromium", use: { browserName: "chromium" } },
     { name: "firefox", use: { browserName: "firefox" } },

@@ -6,7 +6,7 @@ import { parseArgs } from "node:util";
 import { chromium, expect, firefox } from "@playwright/test";
 
 const { values } = parseArgs({ options: {
-  url: { type: "string", default: "https://antonsoo.github.io/stutterscope/" },
+  url: { type: "string", default: "https://anthonymerx.github.io/stutterscope/" },
   out: { type: "string" }, screenshots: { type: "string" },
 } });
 assert(values.out, "--out is required");
